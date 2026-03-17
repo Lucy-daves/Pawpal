@@ -62,7 +62,7 @@ Connect with adorable pets waiting for their forever family. Adopt, love, and ch
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/YOUR_USERNAME/pawpal-php.git
+git clone https://github.com/Lucy-daves/Pawpal.git
 ```
 
 **2. Move to XAMPP's htdocs folder**
